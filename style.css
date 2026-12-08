@@ -87,7 +87,7 @@ img {
     text-align: center;
     margin-top: 0;
 }
-@media (max-width: 768px) {
+@media (max-width: 900px) {
     .lists-container {
         flex-direction: column; /* Items-ah mela kizha varisaiya maathum */
         align-items: center; /* Naduvula align pannum */
