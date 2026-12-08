@@ -94,11 +94,11 @@ img {
     }
     
     .list-box {
-        width: 90%; /* Mobile-la box width 90% aagum */
+        width: 95% !important; /* Mobile-la box width 90% aagum */
     }
 
     img {
-        width: 70%;
+        width: 100% !important;
         max-width: 300px;
         border-radius: 10px /* Image-um mobile-ku etha maadhiri chinadha aagum */
     }
