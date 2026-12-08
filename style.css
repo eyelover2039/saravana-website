@@ -73,21 +73,23 @@ ul,ol {
 .social-btn:hover {
     transform: scale(1.1);
 }
-@media (max-widht: 768px) {
+/* Mobile Screens (768px width ku kammi irundha) */
+@media (max-width: 768px) {
     .lists-container {
-        flex-direction: column;
-        align-items: center;
+        flex-direction: column; /* Items-ah mela kizha varisaiya maathum */
+        align-items: center; /* Naduvula align pannum */
+    }
     
-    }
     .list-box {
-         width: 90%;
-
-    }
-     img {width: 90%;
-     }
-     .social-links {
-            flex-dirction: column;
-                gap: 10px;
+        width: 90%; /* Mobile-la box width 90% aagum */
     }
 
+    img {
+        width: 90%; /* Image-um mobile-ku etha maadhiri chinadha aagum */
+    }
+    
+    .social-links {
+        flex-direction: column; /* Instagram/YouTube buttons-um mela kizha varum */
+        gap: 10px;
+    }
 }
