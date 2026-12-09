@@ -42,6 +42,7 @@ img {
     display: inline-block; /* Text-ku etha maadhiri box size varum */
     max-width: 100%;
     box-sizing: border-box;
+    margin-top: 40px; /* PC-la quote box-a konjam kizha thalluvadhu */
 }
 .social-links {
     display: flex;
@@ -78,10 +79,10 @@ img {
 
 .list-box {
     background: white;
-    padding: 20px;
+    padding: 16px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    width: 300px;
+    width: 250px;
     text-align: left; /* Text-ah left align panna */
 }
 
