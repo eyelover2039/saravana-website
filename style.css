@@ -140,4 +140,18 @@ img {
         margin-top: 24px; /* Mobile-la white box-a konjam kizha thalluvadhu */
         margin-bottom: 10px;
     }
+
+    .list-box {
+        width: 88% !important; /* Mobile-la rendu list box-um konjam chinnadhaga irukkum */
+        padding: 14px 12px;
+    }
+
+    .list-box h3 {
+        font-size: 15px;
+    }
+
+    .list-box li {
+        font-size: 14px;
+        line-height: 1.5;
+    }
 }
