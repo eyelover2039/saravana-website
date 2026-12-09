@@ -107,7 +107,14 @@ img {
     }
     
     .list-box {
-        width: 95% !important; /* Mobile-la box width 90% aagum */
+        width: 90% !important;
+        margin-left: auto;
+        margin-right:auto;
+        text-align: center;         /* Mobile-la box width 90% aagum */
+    }
+    ul, ol {
+        text-align : center;
+        display:inline-block;
     }
 
     img {
@@ -117,9 +124,10 @@ img {
     }
     
     .social-links {
-        flex-direction: column; /* Instagram/YouTube buttons-um mela kizha varum */
+        flex-direction: row; /* Instagram/YouTube buttons-um mela kizha varum */
         gap: 10px;
         width: 200px
+        align-items: center;
     }
 }
 
