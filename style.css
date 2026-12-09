@@ -40,6 +40,8 @@ img {
     border-radius: 10px;
     box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow */
     display: inline-block; /* Text-ku etha maadhiri box size varum */
+    max-width: 100%;
+    box-sizing: border-box;
 }
 .social-links {
     display: flex;
@@ -123,6 +125,17 @@ img {
     }
 
     .tamil-quote {
-        font-size: 19px;
+        font-size: 17px;
+        line-height: 1.7;
+        margin: 0;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+    }
+
+    .quote-box {
+        display: block;
+        width: 100%;
+        padding: 14px 12px;
+        border-radius: 8px;
     }
 }
