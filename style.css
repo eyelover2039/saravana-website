@@ -137,5 +137,7 @@ img {
         width: 100%;
         padding: 14px 12px;
         border-radius: 8px;
+        margin-top: 24px; /* Mobile-la white box-a konjam kizha thalluvadhu */
+        margin-bottom: 10px;
     }
 }
