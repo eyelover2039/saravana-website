@@ -100,6 +100,15 @@ img {
     text-align: center;
     margin-top: 0;
 }
+li {
+    transition: all 0.3s ease;
+    padding: 5px 0;
+}
+li:hover {
+    color: #d9534f;
+    transform: translateX(5px);
+    font-weight: bold;
+}
 @media (max-width: 900px) {
     .lists-container {
         flex-direction: column; /* Items-ah mela kizha varisaiya maathum */
@@ -108,13 +117,15 @@ img {
     
     .list-box {
         width: 90% !important;
-        margin-left: auto;
-        margin-right:auto;
-        text-align: center;         /* Mobile-la box width 90% aagum */
+        margin: 0 auto;         /* Mobile-la box width 90% aagum */
+    }
+    .list-box h3 {
+        text-align: center;
     }
     ul, ol {
-        text-align : center;
+        text-align : left;
         display:inline-block;
+        padding-left: 20px;
     }
 
     img {
