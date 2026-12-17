@@ -149,7 +149,7 @@ img:hover {
     }
 }
 h1 {
-    animation: fadeInDown 1s ease-out;
+    animation: fadeInDown 3s ease-out;
 }
 .navbar {
     display: flex;
