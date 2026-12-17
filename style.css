@@ -1,26 +1,35 @@
 @import url(`https://fonts.googleapis.com/css2?family=poppins:wgt@400;600&display=swap`);
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;700&display=swap');
+:root {
+    --primary-red: #d9534f;
+    --secondary-green: #cf5d00;
+    --bg-light-blue: #86c2d1;
+    --text-dark: #333333;
+    --white: #ffffff;
+    --card-shadow: 0 4px 10px rgba(0,0,0, 0.1);
+}
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 body {
-    background-color: #d9ecff;
+    background-color: var(--bg-light-blue);
     font-family: 'poppins', sans-serif;
     text-align: center;
     padding: 40px;
     margin: 0;
 }
 h1 {
-    color: #d9534f;
+    color: var(--primary-red);
     margin-bottom: 10px;
 }
 h2,h3 {
-    color: #2e8b57;
+    color: var(--secondary-green);
     font-size: 18px;
     line-height: 1.6;
     margin-bottom: 20px;
+    margin-top: 30px;
 }
 h4 {
     color: #2e8b57;
@@ -28,7 +37,13 @@ h4 {
     line-height: 1.6;
     margin-top: 40px;
     margin-bottom: 15px;
-
+}
+p {
+   color: #333333;
+   font-weight: bolder;
+   line-height: 1.6;
+   margin-top: 20px;
+   margin-bottom: 15px; 
 }
 img {
     border-radius: 15px;
@@ -87,10 +102,10 @@ img {
     flex-wrap: wrap;
 }
 .list-box {
-    background: white;
+    background: var(--white);
     padding: 12px 16px;
     border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: var(--card-shadow);
     width: 600px;
     text-align: left;
     border-left : 5px solid #d9534f;
@@ -149,7 +164,7 @@ h1 {
 .logo {
     font-size: 24px;
     font-weight: bold;
-    color: #d9534f;
+    color: var(--primary-red);
 }
 .nav-links {
     list-style: none;
@@ -166,7 +181,7 @@ h1 {
     transition: color 0.3s ease;
 }
 .nav-links li a:hover {
-    color: #d9534f;
+    color: var(--primary-red);
 }
 .contact-form {
     max-width: 400px;
@@ -206,7 +221,7 @@ h1 {
 .submit-btn {
     margin: 20px;
     padding: 12px;
-    background-color: #d9534f;
+    background-color: var(--primary-red);
     color: white;
     border: none;
     border-radius: 8px;
@@ -217,6 +232,62 @@ h1 {
 }
 .submit-btn:hover {
     background-color: #2e8b57;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+.gallery-item {
+    background: white;
+    padding: 40px 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    transition: 0.3s;
+}
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+    100% { transform: translateY(0px); }
+}
+img {
+    animation: float 3s ease-in-out infinite;
+}
+.list-box, .gallery-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.list-box:hover, .gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+.social-btn:hover, .submit-btn:hover {
+    transform: scale(1.8);
+    box-shadow: 0 6px 15px rgba(217,83,79, 0,4);
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.quote-box {
+    animation: fadeInUp 1.2s ease-out;
+}
+.tamil-quote {
+    animation: fadeInUp 1.2s ease-out;
 }
 @media (max-width: 900px) {
     body {
@@ -296,6 +367,11 @@ h1 {
         padding: 25px;
         border-radius: 12px;
         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 0 10px;
     }
 }
 @media (max-width: 600px) {
