@@ -84,6 +84,7 @@ img {
     color: white;
     font-weight: bold;
     transition: 0.3s;
+    margin: 20px;
 }
 .insta {
     background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
@@ -257,7 +258,7 @@ img {
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
 }
 .social-btn:hover, .submit-btn:hover {
-    transform: scale(1.8);
+    transform: scale(1.2);
     box-shadow: 0 6px 15px rgba(217,83,79, 0,4);
 }
 @keyframes fadeInUp {
@@ -276,7 +277,10 @@ img {
 .tamil-quote {
     animation: fadeInUp 1.2s ease-out;
 }
-h1 {
+h2 {
+    animation: fadeInUp 1.2s ease-out;
+}
+p {
     animation: fadeInUp 1.2s ease-out;
 }
 @media (max-width: 900px) {
@@ -295,7 +299,6 @@ h1 {
         flex-direction: column;
         align-items: center;
     }
-    
     .list-box {
         width: 90% !important;
         margin: 0 auto;
@@ -316,7 +319,6 @@ h1 {
         max-width: 300px;
         border-radius: 10px /* Image-um mobile-ku etha maadhiri chinadha aagum */
     }
-    
     .social-links {
         flex-direction: row;
         justify-content: center;
