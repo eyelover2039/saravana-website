@@ -27,7 +27,8 @@ body {
 }
 h1 {
     color: var(--primary-red);
-    margin-bottom: 10px;
+    margin-top: 20px;
+    margin-bottom: 30px;
 }
 h2,h3 {
     color: var(--secondary-green);
@@ -44,7 +45,7 @@ h4 {
     margin-bottom: 15px;
 }
 p {
-   color: #333333;
+   color: var(--text-dark);
    font-weight: bolder;
    line-height: 1.6;
    margin-top: 20px;
@@ -180,7 +181,8 @@ img:hover {
 .contact-form {
     max-width: 400px;
     margin: 30px auto;
-    background: white;
+    background: var(--white);
+    color: var(--text-dark);
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(0,0,0, 0.1);
@@ -282,6 +284,9 @@ img {
     animation: fadeInUp 1.2s ease-out;
 }
 .tamil-quote {
+    animation: fadeInUp 1.2s ease-out;
+}
+h1 {
     animation: fadeInUp 1.2s ease-out;
 }
 h2 {
