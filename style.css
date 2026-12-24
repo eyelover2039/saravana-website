@@ -419,7 +419,7 @@ img {
         align-items: center;
     }
     .navbar {
-        flex-wrap: wrap;
+        flex-direction: row;
         gap: 15px;
         padding: 15px;
     }
