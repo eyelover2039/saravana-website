@@ -430,7 +430,7 @@ img {
         gap: 15px;
     }
     .nav-links li a {
-        font-weight: bold;
+        font-size: bold;
     }
     .contact-form{
         width: 95%;
