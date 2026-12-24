@@ -1,22 +1,24 @@
 :root {
     --primary-red: #d9534f;
     --secondary-green: #cf5d00;
-    --bg-light-blue: #c7a0d6;
+    --bg-light-blue: #87CEFA;
     --text-dark: #333333;
     --white: #ffffff;
     --card-shadow: 0 4px 10px rgba(0,0,0, 0.1);
-    --hover:#6c8df8;
+    --hover:#ff1f57;
     --border: #ff0800;
+    --white-box: #ffffff;
 }
 :root.dark-mode {
     --primary-red: #ff6b6b;
     --secondary-green: #66bb6a;
-    --bg-light-blue: #002130;
-    --text-dark: #6c8df8;
-    --white: #1e1e1e;
+    --bg-light-blue: #0E3386;
+    --text-dark: #7DF9FF;
+    --white: #7df9ff;
     --card-shadow: 0 4px 10px rgba(255, 255, 255, 0.20);
     --hover: #d9534f;
-    --border: #6c8df8;
+    --border: #15f4ee;
+    --white-box: #333333;
 }
 * {
     box-sizing: border-box;
@@ -67,7 +69,7 @@ p {
    color: var(--text-dark);
    font-size: larger;
    font-weight: 900;
-   line-height: 1.6;
+   line-height: 1.2;
    margin-top: 20px;
    margin-bottom: 15px; 
 }
@@ -91,7 +93,7 @@ img {
     line-height: 1.8;
 }
 .quote-box {
-    background-color: var(--white);
+    background-color: var(--white-box);
     padding: 20px;
     border-left: 6px dotted #ff0000;
     border-radius: 10px;
@@ -130,17 +132,17 @@ img {
 .lists-container {
     display: flex;
     justify-content: center;
-    gap: 60px;
+    gap: 20px;
     margin-top: 50px;
     flex-wrap: wrap;
 }
 .list-box {
-    background: var(--white);
+    background: var(--white-box);
     padding: 20px;
     border-radius: 10px;
     box-shadow: var(--card-shadow);
-    width: 300px;
-    margin: 0 auto;
+    width: 400px;
+    margin: 30px;
     text-align: center;
     border-left : 5px solid var(--border);
 }
@@ -178,8 +180,8 @@ img:hover {
     align-items: center;
     background-color: rgba(255,255,255,0.7);
     padding: 15px 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 18px;
+    box-shadow: var(--card-shadow);
     margin-bottom: 40px;
 }
 .logo {
@@ -207,7 +209,7 @@ img:hover {
 .about-box {
     max-width: 600px;
     margin: 30px auto;
-    background: var(--white);
+    background: var(--white-box);
     color: var(--text-dark);
     padding: 25px;
     border-radius: 12px;
@@ -216,7 +218,7 @@ img:hover {
 .contact-me-box {
     max-width: 400px;
     margin: 30px auto;
-    background: var(--white);
+    background: var(--white-box);
     color: var(--text-dark);
     padding: 25px;
     border-radius: 12px;
@@ -225,7 +227,7 @@ img:hover {
 .contact-form {
     max-width: 400px;
     margin: 30px auto;
-    background: var(--white);
+    background: var(--white-box);
     color: #333;
     padding: 25px;
     border-radius: 12px;
@@ -259,8 +261,8 @@ img:hover {
     border-color: #d9534f;
 }
 .submit-btn {
-    margin: 20px 15px;
-    padding: 12px;
+    margin: 28px 20px;
+    padding: 15px;
     background-color: var(--bg-light-blue);
     color: var(--text-dark);
     border: none;
@@ -271,7 +273,7 @@ img:hover {
     transition: 0.3s;
 }
 .submit-btn:hover {
-    background-color: var(--primary-red);
+    background-color: #d9534f;
 }
 .gallery {
     display: grid;
@@ -281,7 +283,7 @@ img:hover {
     margin: 30px auto;
 }
 .gallery-item {
-    background: var(--white);
+    background: var(--white-box);
     padding: 40px 10px;
     border-radius: 12px;
     box-shadow: var(--card-shadow);
@@ -354,7 +356,7 @@ img {
     border: none;
     border-radius: 8px;
     background-color: var(--text-dark);
-    color: var(--white);
+    color: var(--white-box);
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
@@ -372,7 +374,7 @@ img {
         font-size: 26px;
     }
     p {
-        font-size: 16px;
+        font-size: 20px;
         line-height: 1.6;
         padding: 0 5px;
     }
