@@ -438,9 +438,9 @@ img {
         gap: 12px;
     }
     .nav-links li a {
-        font-size: 20px;
-        font-weight: 900;
-        margin: 6px 10px;
+        font-size: 18px;
+        font-weight: 800;
+        margin: 6px;
     }
     .contact-form{
         width: 95%;
@@ -461,8 +461,8 @@ img {
     }
     .dark-btn {
         padding: 6px 10px;
-        font-size: 15px;
-        margin: 0;
+        font-size: 10px;
+        margin: 6px;
     }
     li:hover {
     color: var(--hover);
@@ -475,17 +475,19 @@ img {
         padding: 20px 12px;
     }
     .navbar {
+        flex-direction: column;
         padding: 8px 10px;
-        gap: 6px;
+        gap: 3px;
+        justify-content: space-between;
     }
     .logo {
-        font-size: 15px;
+        font-size: 18px;
     }
     .nav-links {
-        gap: 8px;
+        gap: 3px;
     }
     .nav-links li a {
-        font-size: 15px;
+        font-size: 13px;
     }
     .dark-btn {
         padding: 5px 8px;
