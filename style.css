@@ -420,9 +420,9 @@ img {
     }
     .navbar {
     flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 15px;
+    justify-content: center;
+    gap: 10px 15px;
+    padding: 12px 15px;
     }
     .logo {
         font-size: 18px;
