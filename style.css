@@ -424,17 +424,16 @@ img {
         gap: 8px;
         padding: 10px 12px;
         justify-content: space-between;
+        white-space: nowrap;
     }
     .logo {
         font-size: 18px;
-        white-space: nowrap;
     }
     .nav-links {
         gap: 12px;
     }
     .nav-links li a {
-        font-size: 18px;
-        white-space: nowrap;
+        font-size: 20px;
     }
     .contact-form{
         width: 95%;
@@ -455,8 +454,7 @@ img {
     }
     .dark-btn {
         padding: 6px 10px;
-        font-size: 12px;
-        white-space: nowrap;
+        font-size: 15px;
         margin: 0;
     }
     li:hover {
