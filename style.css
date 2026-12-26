@@ -367,7 +367,7 @@ img {
     cursor: pointer;
     transition: 0.3s;
     font-size: 14px;
-    margin: 12px;
+    white-space: nowrap;
 }
 .dark-btn:hover {
     transform: scale(1.05);
@@ -419,20 +419,22 @@ img {
         align-items: center;
     }
     .navbar {
-    flex-direction: row;
-    gap: 10px 15px;
-    padding: 12px 15px;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 8px;
+        padding: 10px 12px;
+        justify-content: space-between;
     }
     .logo {
-        display: inline-block;
-        font-size: bold;
+        font-size: 18px;
+        white-space: nowrap;
     }
     .nav-links {
-        gap: 15px;
+        gap: 12px;
     }
     .nav-links li a {
-        display: inline-block;
-        font-size: bold;
+        font-size: 18px;
+        white-space: nowrap;
     }
     .contact-form{
         width: 95%;
@@ -452,9 +454,10 @@ img {
         padding: 20px 30px;
     }
     .dark-btn {
-        display: inline-block;
-        padding: 6px 12px;
-        font-size: medium;
+        padding: 6px 10px;
+        font-size: 12px;
+        white-space: nowrap;
+        margin: 0;
     }
     li:hover {
     color: var(--hover);
@@ -465,6 +468,23 @@ img {
 @media (max-width: 600px) {
     body {
         padding: 20px 12px;
+    }
+    .navbar {
+        padding: 8px 10px;
+        gap: 6px;
+    }
+    .logo {
+        font-size: 15px;
+    }
+    .nav-links {
+        gap: 8px;
+    }
+    .nav-links li a {
+        font-size: 12px;
+    }
+    .dark-btn {
+        padding: 5px 8px;
+        font-size: 11px;
     }
     h1 {
         font-size: 26px;
