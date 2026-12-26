@@ -419,8 +419,7 @@ img {
         align-items: center;
     }
     .navbar {
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: row;
     gap: 10px 15px;
     padding: 12px 15px;
     }
@@ -429,9 +428,6 @@ img {
     }
     .nav-links {
         gap: 15px;
-    }
-    .nav-links li a {
-        font-size: bold;
     }
     .contact-form{
         width: 95%;
