@@ -24,6 +24,31 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
+const works = [
+    { title: "Reel Edit 1", category: "Instagram" },
+    { title: "Wedding Treaser", category: "Premiere Pro" },
+    { title: "Cinematic Cut", category: "Davinci Resolve" },
+    { title: "VFX Shot", category: "After Effects" },
+    { title: "Music Video", category: "Davinci Resolve" },
+    { title: "Short Film", category: "Premiere Pro"}
+];
+
+const galleryContainer = document.getElementById("gallery-container");
+
+if (galleryContainer) {
+    works.forEach(function (work, index) {
+        const item = document.createElement("div");
+        item.classList.add("gallery-item");
+        item.innerHTML = `<strong>${work.title}</strong><br><small>${work.category}</small>`;
+
+        if (index === 0) {
+            item.classList.add("featured");
+        }
+
+        galleryContainer.appendChild(item);
+    });
+}
+
 const revealElements = document.querySelectorAll("h1, h2, h3, h4, h5, p, list-box li, img, .gallery-item, .list-box, .quote-box, .social-links, .about-box, .contact-form, .contact-me-box");
 
 const observer = new IntersectionObserver(function (entries) {
