@@ -380,7 +380,6 @@ img:hover {
         font-size: 14px;
     }
     .navbar {
-        flex-direction: row;
         flex-wrap: nowrap;
         gap: 8px;
         padding: 10px 12px;
