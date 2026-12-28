@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
-const revealElements = document.querySelectorAll("h1, h2, h3, h4, h5, p, img, .gallery-item, .list-box, .quote-box, .social-links, .about-box, .contact-form, .contact-me-box");
+const revealElements = document.querySelectorAll("h1, h2, h3, h4, h5, p, list-box li, img, .gallery-item, .list-box, .quote-box, .social-links, .about-box, .contact-form, .contact-me-box");
 
 const observer = new IntersectionObserver(function (entries) {
     entries.forEach(function(entry) {
