@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (localStorage.getItem("theme") === "dark") {
         rootElement.classList.add("dark-mode");
         if (toggleBtn) {
-            toggleBtn.textContent = "☀️ Light Mode";
+            toggleBtn.textContent = "☀️Light Mode";
         }
     }
 
@@ -16,10 +16,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (rootElement.classList.contains("dark-mode")) {
                 localStorage.setItem("theme", "dark");
-                toggleBtn.textContent = "☀️ Light Mode";
+                toggleBtn.textContent = "☀️Light Mode";
             } else {
                 localStorage.setItem("theme", "light");
-                toggleBtn.textContent = "🌙 Dark Mode";
+                toggleBtn.textContent = "🌙Dark Mode";
             }
         });
     }
@@ -49,7 +49,7 @@ if (galleryContainer) {
     });
 }
 
-const revealElements = document.querySelectorAll("h1, h2, h3, h4, h5, p, list-box li, img, .gallery-item, .list-box, .quote-box, .social-links, .about-box, .contact-form, .contact-me-box");
+const revealElements = document.querySelectorAll("h1, h2, h3, h4, h5, p, img, .gallery-item, .list-box, .quote-box, .social-links, .about-box, .contact-form, .contact-me-box");
 
 const observer = new IntersectionObserver(function (entries) {
     entries.forEach(function(entry) {

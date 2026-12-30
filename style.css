@@ -1,24 +1,24 @@
 :root {
-    --primary-red: #d9534f;
-    --secondary-green: #cf5d00;
-    --bg-light-blue: #87CEFA;
-    --text-dark: #333333;
+    --primary-red: #D32F2F;
+    --secondary-green: #1565C0;
+    --bg-light-blue: #bbdefc;
+    --text-dark: #1A1A2E;
     --white: #ffffff;
-    --card-shadow: 0 4px 10px rgba(0,0,0, 0.1);
-    --hover:#ff1f57;
-    --border: #ff0800;
+    --card-shadow: 0 4px 10px rgba(21, 101, 192, 0.15);
+    --hover:#E53935;
+    --border: #D32F2F;
     --white-box: #ffffff;
 }
 :root.dark-mode {
-    --primary-red: #ff6b6b;
-    --secondary-green: #66bb6a;
-    --bg-light-blue: #0E3386;
-    --text-dark: #7DF9FF;
-    --white: #7df9ff;
-    --card-shadow: 0 4px 10px rgba(255, 255, 255, 0.20);
-    --hover: #d9534f;
-    --border: #15f4ee;
-    --white-box: #333333;
+    --primary-red: #FF6B6B;
+    --secondary-green: #4FC3F7;
+    --bg-light-blue: #0A192F;
+    --text-dark: #E6F1FF;
+    --white: #E6F1FF;
+    --card-shadow: 0 4px 10px rgba(79, 195, 247, 0.2);
+    --hover: #FF4757;
+    --border: #FF6B6B;
+    --white-box: #112240;
 }
 * {
     box-sizing: border-box;
@@ -88,14 +88,14 @@ img {
     font-family: 'Noto Sans Tamil', sans-serif;
     font-size: 30px;
     font-weight: 900;
-    color: #d9534f;
+    color: var(--primary-red);
     margin: 30px 0;
     line-height: 1.8;
 }
 .quote-box {
     background-color: var(--white-box);
     padding: 20px;
-    border-left: 8px dotted #ff0000;
+    border-left: 5px solid var(--border);
     border-radius: 10px;
     box-shadow: var(--card-shadow);
     display: inline-block;
@@ -175,7 +175,7 @@ img:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: rgba(255,255,255,0.7);
+    background-color: var(--white-box);
     padding: 15px 30px;
     border-radius: 18px;
     box-shadow: var(--card-shadow);
@@ -195,7 +195,7 @@ img:hover {
 }
 .nav-links li a {
     text-decoration: none;
-    color: #333333;
+    color: var(--text-dark);
     font-weight: 600;
     font-size: 18px;
     transition: color 0.3s ease;
@@ -222,9 +222,10 @@ img:hover {
     box-shadow: var(--card-shadow);
 }
 .contact-me-box p a {
+    text-decoration: none;
     transition: all 0.3s ease;
     padding: 10px 0;
-    color:#9e1cd1;
+    color:var(--secondary-green);
 }
 .contact-me-box p a:hover {
     color: var(--hover);
@@ -269,7 +270,7 @@ img:hover {
 .submit-btn {
     margin: 28px 20px;
     padding: 15px;
-    background-color: var(--bg-light-blue);
+    background-color: var(--secondary-green);
     color: var(--text-dark);
     border: none;
     border-radius: 8px;
