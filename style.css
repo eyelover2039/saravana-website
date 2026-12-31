@@ -284,10 +284,11 @@ img:hover {
 }
 .gallery {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 50px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
     max-width: 900px;
     margin: 30px auto;
+    padding: 0 15px;
 }
 .gallery-item {
     background: var(--white-box);
@@ -408,11 +409,6 @@ img:hover {
         width: 100%;
         box-sizing: border-box;
         font-size: 15px;
-    }
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 30px;
-        padding: 20px 30px;
     }
     .dark-btn {
         padding: 6px 10px;
