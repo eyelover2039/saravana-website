@@ -426,7 +426,7 @@ img:hover {
         padding: 20px 12px;
     }
     .navbar {
-        flex-direction: warp;
+        flex-direction: row;
         flex-wrap: nowrap;
         padding: 8px 10px;
         gap: 3px;
