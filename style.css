@@ -146,26 +146,41 @@ img {
     text-align: center;
     border-left : 5px solid var(--border);
 }
-ul {
+.list-box ul {
     display: inline-block;
     text-align: left;
     margin: 0;
-    padding-left: 20px;
+    padding-left: 0;
+    list-style: none;
 }
 .list-box h3 {
     text-align: center;
     margin-top: 0;
 }
-li {
+.list-box li {
     color: var(--text-dark);
     transition: all 0.3s ease;
     padding: 10px 0;
+    padding-left: 25px;
     font-weight: bold;
+    position: relative;
 }
-li:hover {
+.list-box li::before{
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--primary-red);
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+.list-box li:hover {
     color: var(--hover);
     transform: translateX(5px);
     font-weight: 900;
+}
+.list-box li:hover::before{
+    transform: translateX(5px);
+    color: var(--hover);
 }
 img:hover {
     transform: scale(1.1);
@@ -194,6 +209,7 @@ img:hover {
     padding: 0;
 }
 .nav-links li a {
+    position: relative;
     text-decoration: none;
     color: var(--text-dark);
     font-weight: 600;
@@ -201,7 +217,8 @@ img:hover {
     transition: color 0.3s ease;
 }
 .nav-links li a:hover {
-    color: var(--hover);
+    color: var(--hover) !important;
+    font-weight: 900;
 }
 .about-box {
     max-width: 600px;
@@ -329,6 +346,35 @@ img:hover {
     opacity: 1;
     transform: translateY(0);
 }
+.gallery-item:first-child {
+    position: relative;
+}
+.gallery-item:first-child::before {
+    content: "NEW";
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: var(--primary-red);
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.nav-links li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0%;
+    height: 2px;
+    background-color: var(--hover);
+    transition: width 0.3s ease;
+}
+.nav-links li a:hover::after {
+    width: 100%;
+}
 @media (max-width: 900px) {
     body {
         padding: 20px 15px;
@@ -355,7 +401,7 @@ img:hover {
     ul {
         text-align : left;
         display:inline-block;
-        padding-left: 20px;
+        padding-left: 0;
     }
     li {
         font-size: 18px;
@@ -395,7 +441,7 @@ img:hover {
     }
     .nav-links li a {
         font-size: 18px;
-        font-weight: 800;
+        font-weight: 600;
         margin: 6px;
     }
     .contact-form{
@@ -440,7 +486,7 @@ img:hover {
     }
     .nav-links li a {
         font-size: 15px;
-        font-weight: bold;
+        font-weight: 600;
     }
     .dark-btn {
         padding: 5px 8px;
